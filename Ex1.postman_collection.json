@@ -1,0 +1,119 @@
+{
+  "info": {
+    "_postman_id": "5f9db6ef-09d8-45a3-9fc8-e930a263b005",
+    "name": "Ex1",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "48467930",
+    "_collection_link": "https://go.postman.co/collection/48467930-5f9db6ef-09d8-45a3-9fc8-e930a263b005?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "POST /api/auth/login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"username\": \"admin\",\r\n  \"password\": \"admin123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/auth/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST /api/auth/refresh",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsInJvbGVzIjpbIkFETUlOIl0sInRva2VuVHlwZSI6IkFDQ0VTUyIsImlhdCI6MTc4MDYzODYzNywiZXhwIjoxNzgwNjM5NTM3fQ.EP1AxgjNZT6lNZ8BzrGKwiaOc3QtiIe8dP1dRHXICiJFmimQYtgv1GJbbiIJ45wCvrJGWuc2RFIaUhog7U_YPQ",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"refreshToken\": \"eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsInJvbGVzIjpbIlJFRlJFU0giXSwidG9rZW5UeXBlIjoiUkVGUkVTSCIsImlhdCI6MTc4MDYzODY5NiwiZXhwIjoxNzgxMjQzNDk2fQ.QoTrABMTMPXDoenpn3kZsVR6vYbm_DmhZh8h2Sef9kMu0fh2AqLzlTFhgsIrV29K3fVuTJmym_jG_ZFE3oNjOQ\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/auth/refresh",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "auth",
+            "refresh"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST /api/auth/logout",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsInJvbGVzIjpbIkFETUlOIl0sInRva2VuVHlwZSI6IkFDQ0VTUyIsImlhdCI6MTc4MDYzODYzNywiZXhwIjoxNzgwNjM5NTM3fQ.EP1AxgjNZT6lNZ8BzrGKwiaOc3QtiIe8dP1dRHXICiJFmimQYtgv1GJbbiIJ45wCvrJGWuc2RFIaUhog7U_YPQ",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/auth/logout",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "auth",
+            "logout"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "password",
+      "value": "",
+      "type": "default"
+    }
+  ]
+}
